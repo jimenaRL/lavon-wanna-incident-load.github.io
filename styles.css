@@ -2,7 +2,7 @@
   --cream: #e8aabe;
   --paper: #a7e0e0;
   --ink: #2d251f;
-  --muted: #ca3c66;
+  --muted: #2d251f;
   --terracotta: #ca3c66;
   --terracotta-dark: #db6a8f;
   --sage: #4aa3a2;
@@ -34,6 +34,11 @@ a {
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
 }
 
 .sr-only {
@@ -100,7 +105,8 @@ a {
 
 .site-nav a:hover,
 .site-nav a:focus-visible {
-  color: var(--terracotta);
+  color: var(--ink);
+  text-decoration: underline;
 }
 
 .menu-button {
@@ -140,7 +146,7 @@ a {
 
 .eyebrow {
   margin: 0 0 1.25rem;
-  color: var(--terracotta-dark);
+  color: var(--ink);
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -162,7 +168,7 @@ h1 {
 }
 
 h1 span {
-  color: var(--terracotta);
+  color: var(--ink);
   font-style: italic;
   font-weight: 400;
 }
@@ -202,7 +208,7 @@ h1 span {
 
 .button-primary:hover,
 .button-primary:focus-visible {
-  background: var(--terracotta-dark);
+  background: var(--ink);
 }
 
 .button-secondary:hover,
@@ -336,7 +342,7 @@ h1 span {
 }
 
 .bake-number {
-  color: var(--terracotta);
+  color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.9rem;
   font-style: italic;
@@ -370,7 +376,7 @@ h1 span {
 }
 
 .hours-section .eyebrow {
-  color: var(--terracotta-dark);
+  color: var(--ink);
 }
 
 .hours-card {
@@ -387,7 +393,7 @@ h1 span {
 }
 
 .hours-card span {
-  color: rgba(45, 37, 31, 0.75);
+  color: var(--ink);
   font-size: 0.95rem;
 }
 
@@ -471,11 +477,11 @@ h1 span {
 .contact-section {
   align-items: end;
   background: var(--terracotta);
-  color: var(--paper);
+  color: white;
 }
 
 .contact-section .eyebrow {
-  color: #e8aabe;
+  color: white;
 }
 
 .contact-link {

@@ -3,6 +3,11 @@ const navigation = document.querySelector(".site-nav");
 const openStatus = document.querySelector("#open-status");
 
 if (menuButton && navigation) {
+  const closeMenu = () => {
+    menuButton.setAttribute("aria-expanded", "false");
+    navigation.classList.remove("is-open");
+  };
+
   menuButton.addEventListener("click", () => {
     const isOpen = menuButton.getAttribute("aria-expanded") === "true";
     menuButton.setAttribute("aria-expanded", String(!isOpen));
@@ -11,8 +16,17 @@ if (menuButton && navigation) {
 
   navigation.addEventListener("click", (event) => {
     if (event.target instanceof HTMLAnchorElement) {
-      menuButton.setAttribute("aria-expanded", "false");
-      navigation.classList.remove("is-open");
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      menuButton.getAttribute("aria-expanded") === "true"
+    ) {
+      closeMenu();
+      menuButton.focus();
     }
   });
 }
