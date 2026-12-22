@@ -1,0 +1,70 @@
+.specialsSection {
+  background: var(--terracotta);
+  color: var(--ink);
+}
+
+.specialsSection .eyebrow {
+  color: var(--ink);
+}
+
+.specialsList {
+  border-top: 1px solid rgba(45, 37, 31, 0.35);
+}
+
+.specialItem {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(45, 37, 31, 0.35);
+}
+
+.specialHeader,
+.specialDetails {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.specialHeader h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.soldOutBadge {
+  flex: 0 0 auto;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--ink);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.specialDetails {
+  margin-top: 0.85rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tags span {
+  font-size: 0.75rem;
+  text-transform: capitalize;
+}
+
+.specialDetails strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+@media (max-width: 560px) {
+  .specialHeader {
+    align-items: flex-start;
+  }
+}

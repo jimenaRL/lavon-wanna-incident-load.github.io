@@ -5,6 +5,7 @@
   "navigation": [
     { "label": "About", "href": "#about" },
     { "label": "This week's bakes", "href": "#bakes" },
+    { "label": "Today's specials", "href": "#specials" },
     { "label": "Hours", "href": "#hours" },
     { "label": "Location", "href": "#location" },
     { "label": "Contact", "href": "#contact" }
@@ -34,6 +35,10 @@
     "eyebrow": "Fresh from the oven",
     "title": "This week's bakes",
     "availabilityNote": "Bakes vary by day and sell out quickly. Come early for the fullest selection."
+  },
+  "specials": {
+    "eyebrow": "For today",
+    "title": "Today's specials"
   },
   "hours": {
     "eyebrow": "Come by",

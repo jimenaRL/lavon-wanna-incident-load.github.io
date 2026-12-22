@@ -28,13 +28,15 @@ function assertArray(value, label) {
   }
 }
 
-function validateContent(site, bakes, hours) {
+function validateContent(site, bakes, hours, specials) {
   assertObject(site, "site.json");
   assertArray(site.navigation, "site.json navigation");
   assertArray(bakes, "bakes.json");
   assertObject(hours, "hours.json");
   assertArray(hours.openDays, "hours.json openDays");
   assertArray(hours.schedule, "hours.json schedule");
+  assertObject(specials, "specials.json");
+  assertArray(specials.items, "specials.json items");
 
   if (
     typeof hours.openMinutes !== "number" ||
@@ -45,13 +47,14 @@ function validateContent(site, bakes, hours) {
 }
 
 export async function loadContent() {
-  const [site, bakes, hours] = await Promise.all([
+  const [site, bakes, hours, specials] = await Promise.all([
     readJson("site.json"),
     readJson("bakes.json"),
     readJson("hours.json"),
+    readJson("specials.json"),
   ]);
 
-  validateContent(site, bakes, hours);
+  validateContent(site, bakes, hours, specials);
 
-  return { site, bakes, hours };
+  return { site, bakes, hours, specials };
 }

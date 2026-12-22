@@ -6,12 +6,13 @@ import { Header } from "@/components/Header/Header";
 import { Hero } from "@/components/Hero/Hero";
 import { Hours } from "@/components/Hours/Hours";
 import { Location } from "@/components/Location/Location";
+import { Specials } from "@/components/Specials/Specials";
 import { loadContent } from "@/lib/loadContent";
 
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
-  const { site, bakes, hours } = await loadContent();
+  const { site, bakes, hours, specials } = await loadContent();
 
   return (
     <>
@@ -20,6 +21,7 @@ export default async function Home() {
         <Hero content={site.hero} hours={hours} />
         <About content={site.about} />
         <Bakes content={site.bakes} bakes={bakes} />
+        <Specials content={site.specials} specials={specials} />
         <Hours content={site.hours} schedule={hours.schedule} />
         <Location content={site.location} />
         <Contact content={site.contact} />
