@@ -36,7 +36,18 @@ function validateContent(site, bakes, hours, specials) {
   assertArray(hours.openDays, "hours.json openDays");
   assertArray(hours.schedule, "hours.json schedule");
   assertObject(specials, "specials.json");
-  assertArray(specials.items, "specials.json items");
+  assertArray(specials.weeks, "specials.json weeks");
+
+  specials.weeks.forEach((week, index) => {
+    assertObject(week, `specials.json weeks[${index}]`);
+    assertArray(week.items, `specials.json weeks[${index}] items`);
+
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(week.week)) {
+      throw new Error(
+        `specials.json weeks[${index}] week must use YYYY-MM-DD`,
+      );
+    }
+  });
 
   if (
     typeof hours.openMinutes !== "number" ||

@@ -38,7 +38,8 @@
   },
   "specials": {
     "eyebrow": "For today",
-    "title": "Today's specials"
+    "title": "Today's specials",
+    "archiveLink": "View the specials archive"
   },
   "hours": {
     "eyebrow": "Come by",

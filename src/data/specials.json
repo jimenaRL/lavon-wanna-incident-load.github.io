@@ -1,8 +1,13 @@
 {
-  "week": "2026-11-09",
-  "items": [
-    { "name": "Cardamom buns", "price": 4.5, "tags": ["vegetarian"], "soldOut": false },
-    { "name": "Pumpkin sourdough", "price": 9, "tags": ["vegan"], "soldOut": true },
-    { "name": "Pecan tart", "price": 6.25, "tags": ["vegetarian"], "soldOut": true }
+  "weeks": [
+    { "week": "2026-11-09", "items": [ { "name": "Cardamom buns", "price": 4.5, "tags": ["vegetarian"] } ] },
+    { "week": "2026-11-02", "items": [ { "name": "Fig tart", "price": 6.5, "tags": ["vegetarian"] } ] },
+    {
+      "week": "2026-10-26",
+      "items": [
+        { "name": "Apple crumble bun", "price": 4.75, "tags": ["vegetarian"] },
+        { "name": "Seeded rye", "price": 8.5, "tags": ["vegan"] }
+      ]
+    }
   ]
 }

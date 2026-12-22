@@ -21,7 +21,7 @@ export default async function Home() {
         <Hero content={site.hero} hours={hours} />
         <About content={site.about} />
         <Bakes content={site.bakes} bakes={bakes} />
-        <Specials content={site.specials} specials={specials} />
+        <Specials content={site.specials} specials={specials.weeks[0]} />
         <Hours content={site.hours} schedule={hours.schedule} />
         <Location content={site.location} />
         <Contact content={site.contact} />

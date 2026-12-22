@@ -65,6 +65,9 @@ export function Specials({ content, specials }) {
             </article>
           ))}
         </div>
+        <a className={styles.archiveLink} href="/archive.html">
+          {content.archiveLink}
+        </a>
       </div>
     </section>
   );

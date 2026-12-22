@@ -1,0 +1,83 @@
+.archiveSection {
+  background: var(--paper);
+}
+
+.searchLabel {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.85rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+.searchInput::placeholder {
+  color: rgba(45, 37, 31, 0.55);
+}
+
+.searchInput:focus {
+  outline: 0;
+  border-bottom-width: 2px;
+}
+
+.resultCount {
+  margin: 0.65rem 0 2.5rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.monthGroup + .monthGroup {
+  margin-top: 3.5rem;
+}
+
+.monthHeading {
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.weekGroup {
+  scroll-margin-top: 6rem;
+}
+
+.weekGroup + .weekGroup {
+  margin-top: 2.5rem;
+}
+
+.weekLink {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25rem;
+}
+
+.emptyState {
+  margin: 0;
+  padding: 2rem 0;
+  border-top: 1px solid var(--ink);
+  color: var(--muted);
+}
+
+@media (max-width: 560px) {
+  .monthGroup + .monthGroup {
+    margin-top: 2.75rem;
+  }
+}

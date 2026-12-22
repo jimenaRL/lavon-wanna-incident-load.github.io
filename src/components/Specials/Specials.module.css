@@ -87,6 +87,16 @@
   font-weight: 500;
 }
 
+.archiveLink {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25rem;
+}
+
 @media (max-width: 560px) {
   .specialHeader {
     align-items: flex-start;
