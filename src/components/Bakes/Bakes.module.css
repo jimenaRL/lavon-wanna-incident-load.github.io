@@ -1,0 +1,74 @@
+.sectionWarm {
+  display: block;
+  background: var(--paper);
+}
+
+.sectionHeading {
+  max-width: 50rem;
+  margin-bottom: 3.5rem;
+}
+
+.bakesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.bakeCard {
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.bakeNumber {
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.bakeCard h3 {
+  margin: 2.75rem 0 0.75rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.bakeCard p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.availabilityNote {
+  max-width: 34rem;
+  margin: 1.5rem 0 0 auto;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-style: italic;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .bakesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .bakesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bakeCard h3 {
+    margin-top: 1.5rem;
+  }
+
+  .availabilityNote {
+    text-align: left;
+  }
+}

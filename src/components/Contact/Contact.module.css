@@ -1,0 +1,44 @@
+.contactSection {
+  align-items: end;
+  background: var(--terracotta);
+  color: white;
+}
+
+.eyebrow {
+  color: white;
+}
+
+.contactSection h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+.contactLink {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid currentColor;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 3vw, 2.5rem);
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .contactSection {
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .contactSection h2 {
+    font-size: clamp(2.6rem, 14vw, 4rem);
+  }
+
+  .contactLink {
+    width: 100%;
+    font-size: clamp(1.15rem, 6vw, 1.75rem);
+  }
+}

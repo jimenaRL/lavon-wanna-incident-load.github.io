@@ -1,0 +1,57 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+
+const dataDirectory = path.join(process.cwd(), "src", "data");
+
+async function readJson(fileName) {
+  const filePath = path.join(dataDirectory, fileName);
+
+  try {
+    const source = await readFile(filePath, "utf8");
+    return JSON.parse(source);
+  } catch (error) {
+    throw new Error(`Unable to load ${fileName}: ${error.message}`, {
+      cause: error,
+    });
+  }
+}
+
+function assertObject(value, label) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    throw new Error(`${label} must be an object`);
+  }
+}
+
+function assertArray(value, label) {
+  if (!Array.isArray(value)) {
+    throw new Error(`${label} must be an array`);
+  }
+}
+
+function validateContent(site, bakes, hours) {
+  assertObject(site, "site.json");
+  assertArray(site.navigation, "site.json navigation");
+  assertArray(bakes, "bakes.json");
+  assertObject(hours, "hours.json");
+  assertArray(hours.openDays, "hours.json openDays");
+  assertArray(hours.schedule, "hours.json schedule");
+
+  if (
+    typeof hours.openMinutes !== "number" ||
+    typeof hours.closeMinutes !== "number"
+  ) {
+    throw new Error("hours.json opening and closing times must be numbers");
+  }
+}
+
+export async function loadContent() {
+  const [site, bakes, hours] = await Promise.all([
+    readJson("site.json"),
+    readJson("bakes.json"),
+    readJson("hours.json"),
+  ]);
+
+  validateContent(site, bakes, hours);
+
+  return { site, bakes, hours };
+}

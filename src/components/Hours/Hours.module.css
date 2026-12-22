@@ -1,0 +1,40 @@
+.hoursSection {
+  background: var(--sage);
+  color: var(--ink);
+}
+
+.hoursSection .eyebrow {
+  color: var(--ink);
+}
+
+.hoursCard {
+  border-top: 1px solid rgba(45, 37, 31, 0.35);
+}
+
+.hoursCard div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid rgba(45, 37, 31, 0.35);
+}
+
+.hoursCard span {
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.hoursCard strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 500;
+}
+
+@media (max-width: 560px) {
+  .hoursCard div {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}

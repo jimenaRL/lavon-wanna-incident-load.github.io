@@ -1,0 +1,58 @@
+{
+  "title": "Crumb & Co | Neighborhood Bakery",
+  "description": "Crumb & Co is a neighborhood bakery serving fresh breads and pastries at 14 Elm Street.",
+  "brand": "Crumb & Co",
+  "navigation": [
+    { "label": "About", "href": "#about" },
+    { "label": "This week's bakes", "href": "#bakes" },
+    { "label": "Hours", "href": "#hours" },
+    { "label": "Location", "href": "#location" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Your neighborhood bakery",
+    "title": "Crumb & Co",
+    "tagline": "Good bread, warm pastries, and a friendly face on Elm Street.",
+    "primaryAction": {
+      "label": "See this week's bakes",
+      "href": "#bakes"
+    },
+    "secondaryAction": {
+      "label": "Plan your visit",
+      "href": "#hours"
+    }
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Baked slowly. Shared gladly.",
+    "paragraphs": [
+      "Crumb & Co is a small neighborhood bakery built around simple things done well: naturally leavened bread, buttery pastries, and ingredients we know and trust.",
+      "We bake in small batches every morning, so there is always something fresh to take home—or enjoy right outside our door."
+    ]
+  },
+  "bakes": {
+    "eyebrow": "Fresh from the oven",
+    "title": "This week's bakes",
+    "availabilityNote": "Bakes vary by day and sell out quickly. Come early for the fullest selection."
+  },
+  "hours": {
+    "eyebrow": "Come by",
+    "title": "Opening hours"
+  },
+  "location": {
+    "eyebrow": "Find us",
+    "title": "14 Elm Street",
+    "description": "We are on the corner of Elm and Market. Look for the warm window and the scent of fresh bread.",
+    "directionsLabel": "Get directions",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=14+Elm+Street"
+  },
+  "contact": {
+    "eyebrow": "Say hello",
+    "title": "Questions or special orders?",
+    "email": "hello@crumbandco.example"
+  },
+  "footer": {
+    "address": "Crumb & Co · 14 Elm Street",
+    "hours": "Tue–Sun · 7am–3pm"
+  }
+}

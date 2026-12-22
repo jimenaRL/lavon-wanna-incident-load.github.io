@@ -1,0 +1,85 @@
+.locationSection {
+  align-items: center;
+  background: var(--cream);
+}
+
+.locationCopy h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+.locationDescription {
+  max-width: 32rem;
+  color: var(--muted);
+}
+
+.textLink {
+  display: inline-block;
+  margin-top: 0.75rem;
+  border-bottom: 1px solid currentColor;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.mapCard {
+  position: relative;
+  min-height: 22rem;
+  overflow: hidden;
+  border-radius: 0.25rem;
+  background:
+    linear-gradient(30deg, transparent 48%, rgba(202, 60, 102, 0.08) 49%, rgba(202, 60, 102, 0.08) 51%, transparent 52%),
+    linear-gradient(120deg, transparent 47%, rgba(202, 60, 102, 0.08) 48%, rgba(202, 60, 102, 0.08) 50%, transparent 51%),
+    #e8aabe;
+}
+
+.mapRoad {
+  position: absolute;
+  width: 120%;
+  height: 2.5rem;
+  background: rgba(167, 224, 224, 0.72);
+}
+
+.mapRoadOne {
+  top: 29%;
+  left: -10%;
+  transform: rotate(22deg);
+}
+
+.mapRoadTwo {
+  top: 58%;
+  left: -10%;
+  transform: rotate(-18deg);
+}
+
+.mapPin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  place-items: center;
+  border: 0.35rem solid var(--paper);
+  border-radius: 50% 50% 50% 0;
+  background: var(--terracotta);
+  color: white;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+@media (max-width: 560px) {
+  .locationCopy h2 {
+    font-size: clamp(2.6rem, 14vw, 4rem);
+  }
+
+  .mapCard {
+    min-height: 16rem;
+  }
+}

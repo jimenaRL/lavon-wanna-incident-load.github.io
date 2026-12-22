@@ -1,0 +1,20 @@
+{
+  "openDays": [0, 2, 3, 4, 5, 6],
+  "openMinutes": 420,
+  "closeMinutes": 900,
+  "schedule": [
+    {
+      "days": "Tuesday–Sunday",
+      "time": "7am–3pm"
+    },
+    {
+      "days": "Monday",
+      "time": "Closed"
+    }
+  ],
+  "statusText": {
+    "initial": "Open Tue–Sun, 7am–3pm",
+    "open": "Open now · closes at 3pm",
+    "closed": "Closed now · open Tue–Sun, 7am–3pm"
+  }
+}
