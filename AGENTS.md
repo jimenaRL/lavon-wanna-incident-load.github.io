@@ -6,6 +6,12 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
+"Security rules" section:
+- No secrets in front-end code. Secrets go only in .env, which stays in .gitignore.
+- Show anything a visitor types as plain text, never as HTML.
+- No new packages or outside scripts without asking me first. Pin exact versions.
+- Never turn off a security rule to make an error go away. Propose a narrower rule instead.
+
 <!-- END:nextjs-agent-rules -->
 
 <!-- BEGIN:nextjs-agent-upgrade -->
