@@ -219,7 +219,7 @@ function buildPdfDefinition({
     pageMargins: [48, 48, 48, 48],
     defaultStyle: {
       fontSize: 10,
-      color: "#2d251f",
+      color: "#432818",
     },
     styles: {
       business: {
@@ -235,7 +235,7 @@ function buildPdfDefinition({
       label: {
         fontSize: 9,
         bold: true,
-        color: "#6b6058",
+        color: "#99582a",
         margin: [0, 0, 0, 4],
       },
       clientName: {
@@ -246,7 +246,7 @@ function buildPdfDefinition({
       tableHeader: {
         bold: true,
         color: "#ffffff",
-        fillColor: "#2d251f",
+        fillColor: "#432818",
       },
       totalLabel: {
         bold: true,

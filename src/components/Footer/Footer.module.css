@@ -4,7 +4,7 @@
   gap: 1.5rem;
   padding: 1.5rem clamp(1.25rem, 7vw, 7rem);
   background: var(--ink);
-  color: rgba(167, 224, 224, 0.68);
+  color: rgba(187, 148, 87, 0.68);
   font-size: 0.75rem;
 }
 

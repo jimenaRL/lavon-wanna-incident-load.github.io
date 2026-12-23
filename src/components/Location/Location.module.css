@@ -32,16 +32,16 @@
   overflow: hidden;
   border-radius: 0.25rem;
   background:
-    linear-gradient(30deg, transparent 48%, rgba(202, 60, 102, 0.08) 49%, rgba(202, 60, 102, 0.08) 51%, transparent 52%),
-    linear-gradient(120deg, transparent 47%, rgba(202, 60, 102, 0.08) 48%, rgba(202, 60, 102, 0.08) 50%, transparent 51%),
-    #e8aabe;
+    linear-gradient(30deg, transparent 48%, rgba(111, 29, 27, 0.08) 49%, rgba(111, 29, 27, 0.08) 51%, transparent 52%),
+    linear-gradient(120deg, transparent 47%, rgba(111, 29, 27, 0.08) 48%, rgba(111, 29, 27, 0.08) 50%, transparent 51%),
+    var(--light-apricot);
 }
 
 .mapRoad {
   position: absolute;
   width: 120%;
   height: 2.5rem;
-  background: rgba(167, 224, 224, 0.72);
+  background: rgba(187, 148, 87, 0.72);
 }
 
 .mapRoadOne {

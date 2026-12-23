@@ -23,7 +23,7 @@
 }
 
 .searchInput::placeholder {
-  color: rgba(45, 37, 31, 0.55);
+  color: rgba(67, 40, 24, 0.55);
 }
 
 .searchInput:focus {

@@ -32,12 +32,12 @@
 }
 
 .specialsList {
-  border-top: 1px solid rgba(45, 37, 31, 0.35);
+  border-top: 1px solid rgba(67, 40, 24, 0.35);
 }
 
 .specialItem {
   padding: 1.5rem 0;
-  border-bottom: 1px solid rgba(45, 37, 31, 0.35);
+  border-bottom: 1px solid rgba(67, 40, 24, 0.35);
 }
 
 .specialHeader,

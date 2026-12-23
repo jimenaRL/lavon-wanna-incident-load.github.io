@@ -1,12 +1,18 @@
 :root {
-  --cream: #e8aabe;
-  --paper: #a7e0e0;
-  --ink: #2d251f;
-  --muted: #2d251f;
-  --terracotta: #ca3c66;
-  --terracotta-dark: #db6a8f;
-  --sage: #4aa3a2;
-  --line: rgba(202, 60, 102, 0.24);
+  --dark-wine: #6f1d1bff;
+  --camel: #bb9457ff;
+  --dark-coffee: #432818ff;
+  --chocolate-brown: #99582aff;
+  --light-apricot: #ffe6a7ff;
+
+  --cream: var(--light-apricot);
+  --paper: var(--camel);
+  --ink: var(--dark-coffee);
+  --muted: var(--dark-coffee);
+  --terracotta: var(--chocolate-brown);
+  --terracotta-dark: var(--dark-wine);
+  --sage: var(--camel);
+  --line: rgba(153, 88, 42, 0.24);
 }
 
 * {
