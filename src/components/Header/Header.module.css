@@ -8,7 +8,7 @@
   min-height: 4.5rem;
   padding: 0.75rem clamp(1.25rem, 5vw, 4rem);
   border-bottom: 1px solid var(--line);
-  background: rgba(255, 230, 167, 0.94);
+  background: rgba(254, 250, 224, 0.94);
   backdrop-filter: blur(12px);
 }
 

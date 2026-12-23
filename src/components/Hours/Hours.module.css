@@ -8,7 +8,7 @@
 }
 
 .hoursCard {
-  border-top: 1px solid rgba(67, 40, 24, 0.35);
+  border-top: 1px solid rgba(40, 54, 24, 0.35);
 }
 
 .hoursCard div {
@@ -17,7 +17,7 @@
   justify-content: space-between;
   gap: 1.25rem;
   padding: 1.35rem 0;
-  border-bottom: 1px solid rgba(67, 40, 24, 0.35);
+  border-bottom: 1px solid rgba(40, 54, 24, 0.35);
 }
 
 .hoursCard span {
