@@ -25,7 +25,7 @@
   },
   "about": {
     "eyebrow": "About us",
-    "title": "Baked slowly. Shared gladly.",
+    "title": ["Baked slowly", "Shared gladly"],
     "paragraphs": [
       "Crumb & Co is a small neighborhood bakery built around simple things done well: naturally leavened bread, buttery pastries, and ingredients we know and trust.",
       "We bake in small batches every morning, so there is always something fresh to take home—or enjoy right outside our door."
