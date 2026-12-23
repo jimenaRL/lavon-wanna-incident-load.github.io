@@ -1,0 +1,246 @@
+.page {
+  padding: clamp(2.5rem, 8vw, 6rem) clamp(1.25rem, 5vw, 4rem);
+  background: var(--cream);
+}
+
+.shell {
+  width: min(100%, 66rem);
+  margin: 0 auto;
+}
+
+.introduction {
+  max-width: 46rem;
+  margin-bottom: 2.25rem;
+}
+
+.introduction h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.75rem, 8vw, 5.25rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.introduction p {
+  margin: 1rem 0 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem !important;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.formSection,
+.totals {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--paper);
+}
+
+.formSection h2,
+.totals h2 {
+  margin: 0 0 1.25rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 500;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.sectionHeading h2 {
+  margin: 0;
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid rgba(45, 37, 31, 0.4);
+  border-radius: 0.55rem;
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.lineItems {
+  display: grid;
+  gap: 1rem;
+}
+
+.lineItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 7rem 9rem 4.75rem;
+  align-items: end;
+  gap: 0.75rem;
+}
+
+.secondaryButton,
+.removeButton,
+.primaryButton {
+  min-height: 3rem;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.secondaryButton {
+  padding: 0.75rem 1.1rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.removeButton {
+  padding: 0.75rem;
+  background: transparent;
+  color: var(--terracotta);
+  text-decoration: underline;
+}
+
+.removeButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.totals dl {
+  display: grid;
+  gap: 0.75rem;
+  width: min(100%, 28rem);
+  margin: 0 0 0 auto;
+}
+
+.totals dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.totals dt,
+.totals dd {
+  margin: 0;
+}
+
+.totals dd {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+.totals .total {
+  padding-top: 0.25rem;
+  border-bottom: 0;
+  font-size: 1.25rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.primaryButton {
+  padding: 0.85rem 1.4rem;
+  background: var(--terracotta);
+  color: #fff;
+}
+
+.primaryButton:disabled {
+  cursor: wait;
+  opacity: 0.62;
+}
+
+.privacyNote {
+  max-width: 25rem;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.status {
+  min-height: 1.5rem;
+  margin: -0.25rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding-inline: 1rem;
+  }
+
+  .fieldGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .lineItem {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .descriptionField {
+    grid-column: 1 / -1;
+  }
+
+  .removeButton {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .primaryButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .sectionHeading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .secondaryButton {
+    width: 100%;
+  }
+}
