@@ -21,3 +21,42 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project
+
+Crumb & Co is a responsive, data-driven bakery website built with Next.js 16,
+React 19, and JavaScript. It uses server components for page content and
+client components only where browser interaction is required.
+
+## Repository layout
+
+- `src/app/` contains the Next.js layout and routes.
+- `src/components/` contains React components and component-level CSS Modules.
+- `src/data/` contains editable JSON content.
+- `src/lib/loadContent.js` loads and validates JSON content on the server.
+- `public/` contains static assets.
+
+## Development rules
+
+- Use the existing JavaScript, JSX, CSS Module, and JSON patterns.
+- Prefer server components. Add `"use client"` only for components that need
+  browser APIs, hooks, or event handlers.
+- Keep editable copy and structured content in `src/data/*.json`; avoid
+  hardcoding page content in components.
+- Use the `@/*` alias for source imports when it improves clarity.
+- Preserve the existing responsive layout and accessibility behavior.
+- Keep component-specific styles in the matching CSS Module. Put truly global
+  styles in `src/app/globals.css`.
+- Do not introduce TypeScript or a new UI framework without an explicit
+  request.
+
+## Content and validation
+
+- `src/data/site.json` contains page metadata, navigation, and section text.
+- `src/data/bakes.json` contains weekly bake cards.
+- `src/data/hours.json` contains opening hours and open-status settings.
+- `src/data/specials.json` contains special offers.
+- Changes to JSON content are read on the next page request.
+- Run `npm run lint` after JavaScript or JSX changes.
+- Run `npm run build` for changes that affect Next.js rendering or routing.
+
